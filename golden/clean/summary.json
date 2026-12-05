@@ -1,0 +1,40 @@
+{
+  "joints": [
+    {
+      "angle_mean": 19.73,
+      "angle_sd": 0.722,
+      "capability_note": "",
+      "codes": {
+        "TQ041": 1
+      },
+      "cp": 1.331,
+      "cpk": 1.318,
+      "joint": "J1",
+      "n": 44,
+      "nok": 0,
+      "ok": 44,
+      "ok_pct": 100.0,
+      "torque_max": 10.28,
+      "torque_mean": 10.005,
+      "torque_min": 9.72,
+      "torque_sd": 0.1253
+    },
+    {
+      "angle_mean": 39.12,
+      "angle_sd": 2.121,
+      "capability_note": "n < 25",
+      "codes": {},
+      "cp": null,
+      "cpk": null,
+      "joint": "J2",
+      "n": 10,
+      "nok": 0,
+      "ok": 10,
+      "ok_pct": 100.0,
+      "torque_max": 5.2,
+      "torque_mean": 5.023,
+      "torque_min": 4.92,
+      "torque_sd": 0.0998
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "joints": [
+    {
+      "angle_mean": 20.29,
+      "angle_sd": 7.189,
+      "capability_note": "",
+      "codes": {
+        "TQ010": 1,
+        "TQ011": 1,
+        "TQ012": 1,
+        "TQ014": 1,
+        "TQ020": 1,
+        "TQ022": 1,
+        "TQ030": 1,
+        "TQ031": 1,
+        "TQ040": 1,
+        "TQ041": 1
+      },
+      "cp": 0.135,
+      "cpk": 0.085,
+      "joint": "J1",
+      "n": 50,
+      "nok": 6,
+      "ok": 44,
+      "ok_pct": 88.0,
+      "torque_max": 10.9,
+      "torque_mean": 9.815,
+      "torque_min": 1.6,
+      "torque_sd": 1.2317
+    },
+    {
+      "angle_mean": 39.12,
+      "angle_sd": 2.121,
+      "capability_note": "n < 25",
+      "codes": {},
+      "cp": null,
+      "cpk": null,
+      "joint": "J2",
+      "n": 10,
+      "nok": 0,
+      "ok": 10,
+      "ok_pct": 100.0,
+      "torque_max": 5.2,
+      "torque_mean": 5.023,
+      "torque_min": 4.92,
+      "torque_sd": 0.0998
+    }
+  ]
+}

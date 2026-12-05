@@ -1,0 +1,4 @@
+joint,n,ok,nok,ok_%,torque_mean,torque_sd,torque_min,torque_max,angle_mean,angle_sd,cp,cpk,codes
+J1,4,0,4,0.0,5.40,5.342,0.10,10.00,11.6,9.37,,,TQ002:1;TQ003:1;TQ010:1;TQ013:1;TQ022:1;TQ030:1
+J2,1,1,0,100.0,5.20,,5.20,5.20,60.0,,,,
+J3,26,26,0,100.0,10.00,0.000,10.00,10.00,18.2,0.00,,,

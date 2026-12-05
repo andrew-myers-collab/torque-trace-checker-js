@@ -1,0 +1,13 @@
+{
+  "name": "torque-trace-checker-js",
+  "version": "1.0.0",
+  "description": "Torque-angle trace checker (JavaScript port)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/cli.js demo"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

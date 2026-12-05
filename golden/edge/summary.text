@@ -1,0 +1,10 @@
+joint   n  ok  nok   ok_%  torque_mean  torque_sd  torque_min  torque_max  angle_mean  angle_sd  cp  cpk
+   J1   4   0    4    0.0         5.40      5.342        0.10       10.00        11.6      9.37         
+   J2   1   1    0  100.0         5.20                   5.20        5.20        60.0                   
+   J3  26  26    0  100.0        10.00      0.000       10.00       10.00        18.2      0.00         
+J1 codes: TQ002=1 TQ003=1 TQ010=1 TQ013=1 TQ022=1 TQ030=1
+J1 cp, cpk: blank (n < 25)
+J2 codes: none
+J2 cp, cpk: blank (n < 25)
+J3 codes: none
+J3 cp, cpk: blank (sd = 0)

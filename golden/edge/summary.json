@@ -1,0 +1,62 @@
+{
+  "joints": [
+    {
+      "angle_mean": 11.62,
+      "angle_sd": 9.369,
+      "capability_note": "n < 25",
+      "codes": {
+        "TQ002": 1,
+        "TQ003": 1,
+        "TQ010": 1,
+        "TQ013": 1,
+        "TQ022": 1,
+        "TQ030": 1
+      },
+      "cp": null,
+      "cpk": null,
+      "joint": "J1",
+      "n": 4,
+      "nok": 4,
+      "ok": 0,
+      "ok_pct": 0.0,
+      "torque_max": 10.0,
+      "torque_mean": 5.4,
+      "torque_min": 0.1,
+      "torque_sd": 5.3423
+    },
+    {
+      "angle_mean": 60.0,
+      "angle_sd": null,
+      "capability_note": "n < 25",
+      "codes": {},
+      "cp": null,
+      "cpk": null,
+      "joint": "J2",
+      "n": 1,
+      "nok": 0,
+      "ok": 1,
+      "ok_pct": 100.0,
+      "torque_max": 5.2,
+      "torque_mean": 5.2,
+      "torque_min": 5.2,
+      "torque_sd": null
+    },
+    {
+      "angle_mean": 18.25,
+      "angle_sd": 0.0,
+      "capability_note": "sd = 0",
+      "codes": {},
+      "cp": null,
+      "cpk": null,
+      "joint": "J3",
+      "n": 26,
+      "nok": 0,
+      "ok": 26,
+      "ok_pct": 100.0,
+      "torque_max": 10.0,
+      "torque_mean": 10.0,
+      "torque_min": 10.0,
+      "torque_sd": 0.0
+    }
+  ]
+}

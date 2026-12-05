@@ -1,0 +1,642 @@
+{
+  "counts": {
+    "nok": 6,
+    "ok": 54
+  },
+  "traces": [
+    {
+      "codes": [],
+      "final_angle": 18.9,
+      "final_torque": 10.03,
+      "gradient": 0.42,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0001"
+    },
+    {
+      "codes": [],
+      "final_angle": 21.0,
+      "final_torque": 10.22,
+      "gradient": 0.388,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0002"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.2,
+      "final_torque": 10.2,
+      "gradient": 0.401,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0003"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.4,
+      "final_torque": 9.95,
+      "gradient": 0.389,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0004"
+    },
+    {
+      "codes": [],
+      "final_angle": 18.7,
+      "final_torque": 9.87,
+      "gradient": 0.414,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0005"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.9,
+      "final_torque": 10.18,
+      "gradient": 0.404,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0006"
+    },
+    {
+      "codes": [
+        "TQ030"
+      ],
+      "final_angle": 19.8,
+      "final_torque": 10.04,
+      "gradient": 0.398,
+      "joint_id": "J1",
+      "messages": [
+        "TQ030: torque before snug; possible cross-thread or prevailing torque (1.80 > 1.50 Nm)"
+      ],
+      "result": "NOK",
+      "trace_id": "T-0007"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.2,
+      "final_torque": 10.13,
+      "gradient": 0.419,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0008"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.5,
+      "final_torque": 9.96,
+      "gradient": 0.405,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0009"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.1,
+      "final_torque": 10.01,
+      "gradient": 0.396,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0010"
+    },
+    {
+      "codes": [
+        "TQ014",
+        "TQ020"
+      ],
+      "final_angle": 66.0,
+      "final_torque": 10.0,
+      "gradient": 0.121,
+      "joint_id": "J1",
+      "messages": [
+        "TQ014: high angle (66.0 > 40.0 deg)",
+        "TQ020: low gradient (0.121 < 0.200 Nm/deg)"
+      ],
+      "result": "NOK",
+      "trace_id": "T-0011"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.3,
+      "final_torque": 9.88,
+      "gradient": 0.404,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0012"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.3,
+      "final_torque": 10.02,
+      "gradient": 0.405,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0013"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.6,
+      "final_torque": 9.97,
+      "gradient": 0.401,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0014"
+    },
+    {
+      "codes": [
+        "TQ012"
+      ],
+      "final_angle": 22.0,
+      "final_torque": 10.9,
+      "gradient": 0.401,
+      "joint_id": "J1",
+      "messages": [
+        "TQ012: high torque (10.90 > 10.50 Nm)"
+      ],
+      "result": "NOK",
+      "trace_id": "T-0015"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.3,
+      "final_torque": 10.07,
+      "gradient": 0.394,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0016"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.9,
+      "final_torque": 10.14,
+      "gradient": 0.386,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0017"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.1,
+      "final_torque": 9.95,
+      "gradient": 0.391,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0018"
+    },
+    {
+      "codes": [
+        "TQ011",
+        "TQ031"
+      ],
+      "final_angle": 16.1,
+      "final_torque": 8.0,
+      "gradient": 0.373,
+      "joint_id": "J1",
+      "messages": [
+        "TQ011: low torque (8.00 < 9.50 Nm)",
+        "TQ031: torque drop; possible thread strip or slip"
+      ],
+      "result": "NOK",
+      "trace_id": "T-0019"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.5,
+      "final_torque": 10.02,
+      "gradient": 0.385,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0020"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.5,
+      "final_torque": 10.03,
+      "gradient": 0.386,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0021"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.3,
+      "final_torque": 10.01,
+      "gradient": 0.39,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0022"
+    },
+    {
+      "codes": [
+        "TQ022",
+        "TQ040"
+      ],
+      "final_angle": 2.0,
+      "final_torque": 10.0,
+      "gradient": null,
+      "joint_id": "J1",
+      "messages": [
+        "TQ022: gradient not computable (fewer than 3 samples in the band)",
+        "TQ040: re-hit of a tight joint (angle 2.0 < 5.0 deg)"
+      ],
+      "result": "NOK",
+      "trace_id": "T-0023"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.3,
+      "final_torque": 10.03,
+      "gradient": 0.41,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0024"
+    },
+    {
+      "codes": [],
+      "final_angle": 18.9,
+      "final_torque": 9.95,
+      "gradient": 0.416,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0025"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.8,
+      "final_torque": 9.92,
+      "gradient": 0.394,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0026"
+    },
+    {
+      "codes": [
+        "TQ010"
+      ],
+      "final_angle": null,
+      "final_torque": 1.6,
+      "gradient": null,
+      "joint_id": "J1",
+      "messages": [
+        "TQ010: threshold never reached (no snug) (peak 1.60 Nm, threshold 2.00 Nm)"
+      ],
+      "result": "NOK",
+      "trace_id": "T-0027"
+    },
+    {
+      "codes": [],
+      "final_angle": 21.0,
+      "final_torque": 10.1,
+      "gradient": 0.381,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0028"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.5,
+      "final_torque": 10.25,
+      "gradient": 0.399,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0029"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.0,
+      "final_torque": 9.72,
+      "gradient": 0.404,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0030"
+    },
+    {
+      "codes": [
+        "TQ041"
+      ],
+      "final_angle": 19.7,
+      "final_torque": 9.99,
+      "gradient": 0.396,
+      "joint_id": "J1",
+      "messages": [
+        "TQ041: reverse rotation"
+      ],
+      "result": "OK",
+      "trace_id": "T-0031"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.4,
+      "final_torque": 9.96,
+      "gradient": 0.388,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0032"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.2,
+      "final_torque": 9.76,
+      "gradient": 0.395,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0033"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.1,
+      "final_torque": 10.15,
+      "gradient": 0.399,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0034"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.8,
+      "final_torque": 9.85,
+      "gradient": 0.391,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0035"
+    },
+    {
+      "codes": [],
+      "final_angle": 18.4,
+      "final_torque": 9.83,
+      "gradient": 0.411,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0036"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.8,
+      "final_torque": 10.01,
+      "gradient": 0.398,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0037"
+    },
+    {
+      "codes": [],
+      "final_angle": 18.7,
+      "final_torque": 9.96,
+      "gradient": 0.419,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0038"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.6,
+      "final_torque": 9.96,
+      "gradient": 0.396,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0039"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.6,
+      "final_torque": 10.28,
+      "gradient": 0.397,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0040"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.7,
+      "final_torque": 10.11,
+      "gradient": 0.392,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0041"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.8,
+      "final_torque": 9.92,
+      "gradient": 0.398,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0042"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.5,
+      "final_torque": 10.16,
+      "gradient": 0.416,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0043"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.0,
+      "final_torque": 10.0,
+      "gradient": 0.398,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0044"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.0,
+      "final_torque": 10.01,
+      "gradient": 0.416,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0045"
+    },
+    {
+      "codes": [],
+      "final_angle": 18.4,
+      "final_torque": 9.81,
+      "gradient": 0.418,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0046"
+    },
+    {
+      "codes": [],
+      "final_angle": 18.9,
+      "final_torque": 9.88,
+      "gradient": 0.408,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0047"
+    },
+    {
+      "codes": [],
+      "final_angle": 18.8,
+      "final_torque": 9.96,
+      "gradient": 0.42,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0048"
+    },
+    {
+      "codes": [],
+      "final_angle": 19.3,
+      "final_torque": 10.0,
+      "gradient": 0.41,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0049"
+    },
+    {
+      "codes": [],
+      "final_angle": 20.3,
+      "final_torque": 10.0,
+      "gradient": 0.387,
+      "joint_id": "J1",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0050"
+    },
+    {
+      "codes": [],
+      "final_angle": 41.5,
+      "final_torque": 5.14,
+      "gradient": 0.098,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0051"
+    },
+    {
+      "codes": [],
+      "final_angle": 38.9,
+      "final_torque": 5.0,
+      "gradient": 0.097,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0052"
+    },
+    {
+      "codes": [],
+      "final_angle": 38.9,
+      "final_torque": 5.03,
+      "gradient": 0.1,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0053"
+    },
+    {
+      "codes": [],
+      "final_angle": 40.0,
+      "final_torque": 5.13,
+      "gradient": 0.101,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0054"
+    },
+    {
+      "codes": [],
+      "final_angle": 39.9,
+      "final_torque": 4.98,
+      "gradient": 0.095,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0055"
+    },
+    {
+      "codes": [],
+      "final_angle": 42.9,
+      "final_torque": 5.2,
+      "gradient": 0.094,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0056"
+    },
+    {
+      "codes": [],
+      "final_angle": 37.8,
+      "final_torque": 4.97,
+      "gradient": 0.102,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0057"
+    },
+    {
+      "codes": [],
+      "final_angle": 37.2,
+      "final_torque": 4.93,
+      "gradient": 0.102,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0058"
+    },
+    {
+      "codes": [],
+      "final_angle": 38.6,
+      "final_torque": 4.93,
+      "gradient": 0.099,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0059"
+    },
+    {
+      "codes": [],
+      "final_angle": 35.5,
+      "final_torque": 4.92,
+      "gradient": 0.107,
+      "joint_id": "J2",
+      "messages": [],
+      "result": "OK",
+      "trace_id": "T-0060"
+    }
+  ]
+}
