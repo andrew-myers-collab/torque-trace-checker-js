@@ -1,5 +1,7 @@
 # torque-trace-checker-js
 
+[![ci](https://github.com/andrew-myers-collab/torque-trace-checker-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/torque-trace-checker-js/actions/workflows/ci.yml)
+
 A fastening tool can report "OK" on final torque alone while the torque-angle curve shows a cross-thread, a missing washer, a stripped thread, or a re-hit of a joint that was already tight. This tool reads torque and angle traces, checks each one against a pass window per joint (final torque, final angle, gradient, early peak, torque drop, re-hit), and prints an OK / NOK result per trace and a batch summary per joint. It is the JavaScript port of `torque-trace-checker` (Python): same rules, rule IDs, rounding, and exit codes. Node 20 or later, no dependencies.
 
 ## Quick start
